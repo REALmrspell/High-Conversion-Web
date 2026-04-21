@@ -1,5 +1,4 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "8KW0qKPAwX9PTt9I-F5v_"
@@ -42,3 +41,9 @@ id = "gw2K6GSedsDlzmdOKRfx2"
 uri = "file://artifacts/packers-movers/public/images/team.png"
 type = "image"
 title = "Professional moving team"
+
+[[outputs]]
+id = "8mAKNEoUVYQIfEl_CFBgz"
+uri = "file://exports/maharaj-movers-source.zip"
+type = "unspecified"
+title = "Maharaj Movers — Complete Source Code"
