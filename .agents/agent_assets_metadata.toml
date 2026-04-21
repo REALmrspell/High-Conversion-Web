@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "8KW0qKPAwX9PTt9I-F5v_"
+uri = "file://artifacts/packers-movers/public/images/hero-bg.png"
+type = "image"
+title = "Dark luxury moving truck"
+
+[[generated]]
+id = "AhpDdo7yVUc4WOrf8Tp1P"
+uri = "file://artifacts/packers-movers/public/images/service-home.png"
+type = "image"
+title = "Luxury living room packing"
+
+[[generated]]
+id = "iBRSZEaxogO9OoUj2dkMm"
+uri = "file://artifacts/packers-movers/public/images/service-office.png"
+type = "image"
+title = "Modern office relocation"
+
+[[generated]]
+id = "L6tUVGZru-JDX1EIwWpzI"
+uri = "file://artifacts/packers-movers/public/images/service-vehicle.png"
+type = "image"
+title = "Luxury car transport"
+
+[[generated]]
+id = "1rlQ4bR9AgFhiuaObzXM2"
+uri = "file://artifacts/packers-movers/public/images/packing-before.png"
+type = "image"
+title = "Poorly packed messy box"
+
+[[generated]]
+id = "bCP79nSbroVN8crTqpzd1"
+uri = "file://artifacts/packers-movers/public/images/packing-after.png"
+type = "image"
+title = "Premium packed sealed box"
+
+[[generated]]
+id = "gw2K6GSedsDlzmdOKRfx2"
+uri = "file://artifacts/packers-movers/public/images/team.png"
+type = "image"
+title = "Professional moving team"
